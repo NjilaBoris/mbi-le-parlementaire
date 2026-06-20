@@ -56,7 +56,7 @@ export default async function DashboardPage({
         <div className="flex items-center gap-3">
           <SortSelect />
           <Link
-            href="/create-article"
+            href="/blog"
             className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
           >
             New article
@@ -90,7 +90,7 @@ export default async function DashboardPage({
             </div>
             <div className="flex gap-3 text-sm">
               <Link href={`/blog/${article.slug}`} className="underline">View</Link>
-              <Link href={`/dashboard/${article.id}/edit`} className="underline">Edit</Link>
+              <Link href={`/blog/${article.id}/edit`} className="underline">Edit</Link>
               <DeleteArticleButton articleId={article.id} />
             </div>
           </div>
@@ -102,7 +102,7 @@ export default async function DashboardPage({
           {Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (
             <Link
               key={p}
-              href={`/dashboard?page=${p}${sort ? `&sort=${sort}` : ""}`}
+              href={`/new?page=${p}${sort ? `&sort=${sort}` : ""}`}
               className={`rounded-md px-3 py-1 text-sm ${
                 p === currentPage
                   ? "bg-indigo-600 text-white"
