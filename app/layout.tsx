@@ -20,6 +20,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "LE PARLEMENTAIRE ",
   description: "A Blog Page",
+  
 
   generator: "Next.js",
   applicationName: "Le Parlementaire",
